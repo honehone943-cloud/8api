@@ -33,7 +33,7 @@ BANNER = """
 
 # ==================== CONFIGURATION ====================
 TELEGRAM_BOT_TOKEN = "8749789047:AAGEVtnYZRoynLLiq2_7KSxKnQvDUNJZmQQ"
-MASTER_ADMINS = {8735813086}
+MASTER_ADMINS = {8735813086 , 8007411901 }
 
 AUTH_FILE = "authorized_users.json"
 
